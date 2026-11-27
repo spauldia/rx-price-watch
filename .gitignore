@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+
+# Pipeline
+pipeline/.venv/
+pipeline/build/
+pipeline/dist/
+pipeline/.pytest_cache/
+pipeline/.ruff_cache/
+pipeline/lake/
+pipeline/site/
+
+# Terraform
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/terraform.tfvars
+infra/backend.hcl
+infra/tfplan
